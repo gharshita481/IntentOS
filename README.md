@@ -2,18 +2,6 @@
 
 IntentOS is an intent-driven operations workspace, not a chatbot overlay. A user states an outcome; the application interprets it, creates an ordered workflow, checks permissions, waits for approval, executes against application records, verifies the resulting state and records an audit trail.
 
-## Run on Windows
-1. Extract this ZIP.
-2. Open the extracted `WebIntentOS_WD05` folder in VS Code. `app.py` and `requirements.txt` must be visible directly in the Explorer.
-3. Open Terminal and run:
-   ```powershell
-   py -m pip install -r requirements.txt
-   py app.py
-   ```
-4. Visit http://127.0.0.1:5000
-5. Stop with Ctrl+C.
-
-If requirements.txt is not found, run `dir`. If you see a nested `WebIntentOS_WD05` folder, run `cd WebIntentOS_WD05` and retry.
 
 ## Demonstrations
 - Compare the Field Notes Backpack, Weekender Carryall and Metro Daypack
